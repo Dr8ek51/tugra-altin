@@ -1,0 +1,10 @@
+{
+  "name": "tugra-altin-sanal-magaza",
+  "private": true,
+  "scripts": {
+    "build": "esbuild src/main.js --bundle --minify --format=iife --loader:.woff2=dataurl --outfile=site/app.js",
+    "isik": "esbuild araclar/bake.mjs --bundle --platform=node --format=esm --loader:.woff2=empty --outfile=araclar/.bake.out.mjs && node araclar/.bake.out.mjs site/isik.js"
+  },
+  "dependencies": { "@fontsource/barlow": "^5.0.0", "@fontsource/bodoni-moda": "^5.0.0", "three": "0.188.0" },
+  "devDependencies": { "esbuild": "^0.27.0" }
+}
