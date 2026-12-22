@@ -1,0 +1,55 @@
+<!DOCTYPE html>
+<html lang="tr">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>Tuğra Altın – Sanal Mağaza</title>
+<meta name="description" content="Tuğra Altın'ın üç boyutlu sanal mağazası. Kapıdan girin, vitrinleri gezin, takıları yakından inceleyin.">
+<meta name="theme-color" content="#0c0d10">
+<link rel="icon" href="favicon.svg" type="image/svg+xml">
+<meta property="og:type" content="website">
+<meta property="og:title" content="Tuğra Altın – Sanal Mağaza">
+<meta property="og:description" content="Kapıdan girin, vitrinleri gezin, takıları yakından inceleyin.">
+<meta property="og:url" content="https://dr8ek51.github.io/tugra-altin/">
+<meta property="og:image" content="https://dr8ek51.github.io/tugra-altin/paylasim.jpg">
+<meta name="twitter:card" content="summary_large_image">
+<link rel="stylesheet" href="app.css?v=67c41ce">
+</head>
+<body data-mod="dis">
+<canvas id="sahne" aria-label="Tuğra Altın mağazasının üç boyutlu görünümü"></canvas>
+
+<header>
+  <span class="logo" data-logo aria-hidden="true"></span>
+  <button type="button" id="cik"><svg viewBox="0 0 20 20" aria-hidden="true"><path d="M12 3H4v14h8M8.5 10H17M14 6.8 17.2 10 14 13.2"/></svg>Dışarı çık</button>
+</header>
+
+<main id="giris">
+  <h1>Buyurun,<br>hoş geldiniz.</h1>
+  <p>Tuğra Altın’ın vitrinlerini gezin, her takıyı elinize almış gibi yakından inceleyin.</p>
+  <button type="button" id="gir"><span>Mağazayı gezin</span></button>
+</main>
+
+<div id="isaretler"></div>
+
+<nav id="alt" aria-label="Mağaza bölümleri"><div id="duraklar"><i id="imlec" aria-hidden="true"></i></div></nav>
+
+<section id="urun" aria-labelledby="u-ad" aria-live="polite">
+  <h2 id="u-ad"></h2>
+  <p id="u-ayar"></p>
+  <p id="u-ac"></p>
+  <p id="u-fiyat"></p>
+  <div class="dugmeler">
+    <a id="u-sor" class="dolu" target="_blank" rel="noopener" hidden>WhatsApp’tan sorun</a>
+    <button type="button" id="u-kapat">Vitrine dön</button>
+  </div>
+</section>
+
+<div id="yukle" role="status"><div data-logo></div><span class="sr">Mağaza hazırlanıyor</span><b><i></i></b></div>
+<div id="hata">Bu tarayıcı 3D görüntülemeyi açamadı. Güncel Chrome, Edge, Safari veya Firefox ile, donanım hızlandırma açıkken deneyin.</div>
+<div id="perde"></div>
+<script src="urunler.js?v=67c41ce"></script>
+<script src="dokular.js?v=67c41ce"></script>
+<script src="isik.js?v=67c41ce"></script>
+<script src="app.js?v=67c41ce"></script>
+</body>
+</html>
